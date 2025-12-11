@@ -1,50 +1,45 @@
-# Remix IDE Blank Template
+# EduLoan - Mantle Co-Learning Camp Challenge
 
-Welcome to your new **Remix IDE Blank Workspace**!
+## Author
+- Nama: Bagas Cahya Pamungkas
+- GitHub: bagadevs
+- Wallet: 0x168798D1Bb8FeC9A527D906f36e6b40e4Cfe7cc2
 
-This workspace has been generated using the "Blank Template" option in Remix IDE. It starts with only minimal configuration files, giving you full control to build your project from scratch.
+## Features Implemented
+- [x] Apply Loan
+- [x] Approve/Reject Loan
+- [x] Disburse Loan
+- [x] Make Payment
+- [x] Check Default
 
----
+## Screenshots
+## Screenshots
 
-## What's Included?
+### Deploy Contract
+![Deploy](screenshots/deploy.png)
 
-- **`remix.config.json`**: Default Remix IDE workspace configuration.
-- **`.prettierrc.json`**: Basic Prettier formatting rules for code consistency.
+### Apply Loan
+![Apply Loan](screenshots/apply-loan.png)
+![Apply Loan Step 2](screenshots/apply-loan2.png)
 
-No contract files, folders, or sample code are included.
+### Approve Loan
+![Approve Loan](screenshots/approve-loan.png)
 
----
+### Payment
+![Payment](screenshots/payment.png)
 
-## Getting Started
 
-1. **Create Files & Folders**
+## How to Test
+1. Deploy contract di Mantle Sepolia
+2. Admin deposit funds
+3. User apply loan
+4. Admin approve loan
+5. Admin disburse loan
+6. User make payment
 
-   - Add new Solidity files, scripts, or folders as needed for your project.
-   - You can organize your workspace structure in any way you like.
-
-2. **Setup Project Settings** (Optional)
-
-   - Modify `remix.config.json` or add additional configuration files as your project grows.
-
-3. **Write & Compile Smart Contracts**
-
-   - Use the **Solidity Compiler** and **Deploy & Run Transactions** plugins (available in Remix IDE's left sidebar) to develop and test your contracts.
-
-4. **(Optional) Initialize Git**
-
-   - If you checked "Initialize as a Git repository" during workspace creation, you can start committing your code immediately.
-
----
-
-## Useful Resources
-
-- [Remix IDE Documentation](https://remix-ide.readthedocs.io/)
-- [Solidity Language Documentation](https://docs.soliditylang.org/)
-- [Remix IDE Community Forum](https://forum.remix.ethereum.org/)
-
----
-
-Happy coding! 🚀 
-
-_Remix IDE Team_
-
+## Lessons Learned
+- Memahami state machine pada smart contract  
+- Cara menangani validasi status menggunakan modifier `inStatus`  
+- Debug error revert seperti "Status pinjaman tidak valid"  
+- Penggunaan event untuk tracking aktivitas kontrak  
+- Test transaksi on-chain menggunakan Remix dan Mantle Explorer  
