@@ -5,6 +5,9 @@
 - GitHub: bagadevs
 - Wallet: 0x168798D1Bb8FeC9A527D906f36e6b40e4Cfe7cc2
 
+## Contract Address (Mantle Sepolia)
+0x3FAcd254dDE3Ad5097ff16E6A632B5337f0dCBB5
+
 ## Features Implemented
 - [x] Apply Loan
 - [x] Approve/Reject Loan
@@ -12,7 +15,6 @@
 - [x] Make Payment
 - [x] Check Default
 
-## Screenshots
 ## Screenshots
 
 ### Deploy Contract
